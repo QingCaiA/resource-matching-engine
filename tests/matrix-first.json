@@ -1,0 +1,328 @@
+{
+  "engine": "a0a9410dc197cdd25d21fdbb6e563afabf7f4b59aab0f5b0f3cc3390f0c3df2e",
+  "lock": "be84cfa8f04a3617c9587381400bd1fd743ccc60f722afb05395f37516b5d72e",
+  "started_utc": "2027-01-01T17:33:26.120396+00:00",
+  "python": "3.11.9",
+  "system": "Windows",
+  "results": [
+    {
+      "id": "C01",
+      "expected": [
+        2,
+        "0"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6/RAW",
+      "actual": [
+        2,
+        "0"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C02",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C03",
+      "expected": [
+        2,
+        "4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6/RAW",
+      "actual": [
+        2,
+        "4"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C04",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C05",
+      "expected": [
+        2,
+        "22"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6/RAW",
+      "actual": [
+        2,
+        "22"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C06",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C07",
+      "expected": [
+        2,
+        "0"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6/RAW",
+      "actual": [
+        2,
+        "0"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C08",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C09",
+      "expected": [
+        2,
+        "5"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6/RAW",
+      "actual": [
+        2,
+        "5"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C10",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C11",
+      "expected": [
+        2,
+        "18"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6/RAW",
+      "actual": [
+        2,
+        "18"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C12",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C13",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6/RAW",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C14",
+      "expected": [
+        2,
+        "13"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6",
+      "actual": [
+        2,
+        "13"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C15",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6/RAW",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C16",
+      "expected": [
+        2,
+        "22"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6",
+      "actual": [
+        2,
+        "22"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C17",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6/RAW",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C18",
+      "expected": [
+        2,
+        "1612272"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6",
+      "actual": [
+        2,
+        "1612272"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C19",
+      "expected": [
+        2,
+        "15"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6/RAW",
+      "actual": [
+        2,
+        "15"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C20",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C21",
+      "expected": [
+        2,
+        "23"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6/RAW",
+      "actual": [
+        2,
+        "23"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C22",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C23",
+      "expected": [
+        2,
+        "24"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PAIR6/RAW",
+      "actual": [
+        2,
+        "24"
+      ],
+      "verified": true,
+      "panel": "gamma"
+    },
+    {
+      "id": "C24",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PAIR6",
+      "actual": null,
+      "verified": true,
+      "panel": "gamma"
+    }
+  ],
+  "finished_utc": "2027-01-01T17:33:32.760963+00:00",
+  "total": 24,
+  "passed": 24,
+  "counts": {
+    "optimal": 12,
+    "infeasible": 12
+  }
+}
