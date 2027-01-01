@@ -1,0 +1,12 @@
+{
+  "locked_utc": "2027-01-01T17:33:25.916239+00:00",
+  "reason": "Supplement requested after the original 108 cases exercised no dedicated square-assignment backend. Same solver, worker, scoring and timeouts.",
+  "original_first_run_sha256": "cc53f9e6f1871fc9ac3a905cf605e4f93b5388a8ad7b576f248a72440ad44a55",
+  "files": {
+    "gamma/cases.json": "e1211fcdb158e4c6fbbb2c1a9e556f74a3601d94e3d4b12687cae24c4b7e343a",
+    "gamma/generate.py": "2107d0ee30793e3d0f3a97d96c9cb2c838751d1f9ecde14359633be62a1aad63",
+    "gamma/README.md": "7a2dc94e1d94262d643432cb8c5560f1788daab7bba8eb2e5a68ef872e0b3ddc",
+    "matrix.py": "b9eea956323a9dce638fcccef3c74155f4b6e35b78a630e1181efd5a9d522ad0",
+    "run_case.py": "a814f7368465941f08a2056a1cdd803ce0e50312863abe36cedbf7ccfbb2e1ce"
+  }
+}
