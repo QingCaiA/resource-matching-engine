@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "baseline": "PLANNER6-2",
+  "files": 214,
+  "frozen_utc": "2027-01-01T17:22:04.968268+00:00",
+  "engine_manifest_sha256": "a0a9410dc197cdd25d21fdbb6e563afabf7f4b59aab0f5b0f3cc3390f0c3df2e",
+  "protocol": "Before generating test cases, freeze the entire solver, four routing manifests, verifier and supplied examples. No access by the case authors to solver sources, previous tests, runs, outputs or routing logic. Test authors use only a written protocol, Python standard library and new synthetic inputs. Lock inputs, expected answers and oracle sources before any candidate execution on the panel. Run the unmodified entry point once per case in a fresh interpreter without a warm cache. Use the defaults, a 30-second watchdog for each solve and another 30 seconds for verification, one process per step. Require exact feasibility, minimum stored row count and then the minimum worst-case charge, successful certificate recheck in a new interpreter, and successful recovery of the full packet. No regrading after viewing outputs. Report timeouts, unsupported, invalid and inconclusive separately from mathematical infeasibility. A protocol dispute must remain visible. Publish the first results and materialize the tests for regression. This is a machine-run holdout with separate AI case authors, not an external human audit."
+}

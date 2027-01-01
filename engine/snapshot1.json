@@ -1,0 +1,10 @@
+{
+  "source": "u-engine-r6-01-semantics",
+  "checked": 75,
+  "copied": {
+    "sem6_caps.py": "e162f2800e00e944df73aba298b8c476476a37a812ee9dc05f51f352f85d0296",
+    "sem6_nf.py": "c4493bea09baeff0cf6efe4d900ff130e0f553dc50dce93e5dd6960ee06f3fd1",
+    "sem6_planner.py": "c5aebcefadeb1ba0cbbc655b227359ca9c843a8fabefb8efd35159e2c84d4fcc",
+    "sem6.py": "5a728f083d31539ff60e49f21c39a1784e6f42ae3a1b84bc77757ffafcaad18e"
+  }
+}

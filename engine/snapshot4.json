@@ -1,0 +1,23 @@
+{
+  "source": "u-engine-r6-04-longrun",
+  "checked": 18,
+  "copied": {
+    "longrun6/__init__.py": "82968501693cf3ac2f64f71eee956ecd0d23a67de5d16d91d782438da2913cce",
+    "longrun6/access.py": "111ca15ee5312445f2507e7389abc27c81c4ce36e2e71a60924c1044a66053f7",
+    "longrun6/challenge.py": "21d259897ff44ea4f11ab8494dce4d628d4c7d064f9db92bb8f53bc49df166c4",
+    "longrun6/construct.py": "17815ac070e0a5d70d302d14b487428c8db58a1603b19d231b59c6188d025baf",
+    "longrun6/contract.py": "7826a88b93e14c7c6b99507596edf94cab85d7535587ccd6758fa869ee0a54c5",
+    "longrun6/decide.py": "10df048daa381419f4dd7e63adeaacdb907156b41db62b2b8148ca1e20ec0248",
+    "longrun6/hz_common.py": "2a78b42b2f86646c5d3ebddb8ce80bf15f994fb285580584a4cf0ec966f33a1d",
+    "longrun6/hz_referee.py": "cb74bb763a16c94e1c968db0b7d271f0cd31700e8734fde78467bdf71999e528",
+    "longrun6/review.py": "c3db0791d9fa526f26bc7843657248f6f65df0e39699fbf8705478fe4306ce58",
+    "longrun6/source/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "longrun6/source/build.py": "796eb1b13cda0ce65502d4b4e5b54ccf5d505c52ef1aa367773c407f1add8463",
+    "longrun6/source/check.py": "644ba2092c9e12adf37f3bc8a29b504de7d83b35d41bf3aea93a5003b0783731",
+    "longrun6/source/codec.py": "bfe1865b3864d733489d27b0ceb623df39f999517265042834559dd1d18427e5",
+    "longrun6/source/schema.py": "c1c0ef428faf39c9eafc6f3d1b44c6f79f97b549c2c8f9e9ccebcf8018f3bcd5",
+    "longrun6/synthesis.py": "969fc703374da38b18af27760b78fac3863392b26973213f540f85a0163ece09",
+    "longrun6/uc_contract.py": "f1a74fb283509d9e9ac749c126471f5cb22d6c8024270295f1cb240987280ae1",
+    "longrun6/wire.py": "e57d6aa3324ffe6f6a8b24df8d29b5251846399e40393d72458874ab73ec12ff"
+  }
+}
