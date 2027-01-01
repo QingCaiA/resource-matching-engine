@@ -1,0 +1,1 @@
+{"domain":"options","blocks":[{"options":[{"ids":["票甲"],"weight":"3/2","cost":1,"fail":["雨"]},{"ids":["票乙"],"weight":2,"cost":3}]}],"bans":["雨"],"H":1,"eligible":{},"pools":{},"rule":{"initial":[0,1],"layers":[[{"obs":"?","ban":null,"edges":[{"to":0}]},{"obs":"?","ban":"雨","edges":[{"to":0}]}]]}}

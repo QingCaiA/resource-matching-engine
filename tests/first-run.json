@@ -1,0 +1,1576 @@
+{
+  "engine": "a0a9410dc197cdd25d21fdbb6e563afabf7f4b59aab0f5b0f3cc3390f0c3df2e",
+  "lock": "46932f47fe87a09081c7ae84b6f0978a65916dc396063528ae97f7d340a23eee",
+  "started_utc": "2027-01-01T17:26:31.748085+00:00",
+  "python": "3.11.9",
+  "system": "Windows",
+  "results": [
+    {
+      "id": "A01",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A02",
+      "expected": [
+        4,
+        "22/3"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "22/3"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A03",
+      "expected": [
+        5,
+        "37/4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "37/4"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A04",
+      "expected": [
+        5,
+        "49/6"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "49/6"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A05",
+      "expected": [
+        5,
+        "133/12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "133/12"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A06",
+      "expected": [
+        6,
+        "9"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "9"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A07",
+      "expected": [
+        6,
+        "133/12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "133/12"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A08",
+      "expected": [
+        6,
+        "59/6"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "59/6"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A09",
+      "expected": [
+        2,
+        "71/12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "71/12"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A10",
+      "expected": [
+        2,
+        "19/3"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "19/3"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A11",
+      "expected": [
+        2,
+        "27/4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "27/4"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A12",
+      "expected": [
+        2,
+        "43/6"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "43/6"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A13",
+      "expected": [
+        4,
+        "91/12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "91/12"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A14",
+      "expected": [
+        2,
+        "8"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "8"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A15",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A16",
+      "expected": [
+        2,
+        "53/6"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "53/6"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A17",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A18",
+      "expected": [
+        6,
+        "125/21"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "125/21"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A19",
+      "expected": [
+        6,
+        "815/84"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "815/84"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A20",
+      "expected": [
+        6,
+        "79/14"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "79/14"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A21",
+      "expected": [
+        6,
+        "291/28"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "291/28"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A22",
+      "expected": [
+        6,
+        "220/21"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "220/21"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A23",
+      "expected": [
+        6,
+        "775/84"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "775/84"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A24",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A25",
+      "expected": [
+        6,
+        "25/4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "25/4"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A26",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A27",
+      "expected": [
+        6,
+        "85/12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "85/12"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A28",
+      "expected": [
+        6,
+        "23/3"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "23/3"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A29",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A30",
+      "expected": [
+        6,
+        "17/2"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "17/2"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A31",
+      "expected": [
+        6,
+        "35/4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "35/4"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A32",
+      "expected": [
+        6,
+        "28/3"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        6,
+        "28/3"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A33",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A34",
+      "expected": [
+        5,
+        "68/15"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "68/15"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A35",
+      "expected": [
+        5,
+        "29/5"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "29/5"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A36",
+      "expected": [
+        5,
+        "161/30"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "161/30"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A37",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A38",
+      "expected": [
+        5,
+        "33/5"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "33/5"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A39",
+      "expected": [
+        5,
+        "421/60"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "421/60"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A40",
+      "expected": [
+        5,
+        "223/30"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "223/30"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A41",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A42",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A43",
+      "expected": [
+        4,
+        "31/12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "31/12"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A44",
+      "expected": [
+        4,
+        "31/12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "31/12"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A45",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A46",
+      "expected": [
+        2,
+        "31/12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "31/12"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A47",
+      "expected": [
+        2,
+        "31/12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "31/12"
+      ],
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "A48",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "alpha"
+    },
+    {
+      "id": "B01",
+      "expected": [
+        2,
+        "0"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "0"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B02",
+      "expected": [
+        2,
+        "0"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "0"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B03",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B04",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B05",
+      "expected": [
+        4,
+        "7"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "7"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B06",
+      "expected": [
+        4,
+        "7"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "7"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B07",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B08",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B09",
+      "expected": [
+        3,
+        "8"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "8"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B10",
+      "expected": [
+        3,
+        "8"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "8"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B11",
+      "expected": [
+        4,
+        "12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "12"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B12",
+      "expected": [
+        4,
+        "12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "12"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B13",
+      "expected": [
+        3,
+        "8"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "8"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B14",
+      "expected": [
+        3,
+        "8"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "8"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B15",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B16",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B17",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "SEM6+PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B18",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "SEM6+PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B19",
+      "expected": [
+        2,
+        "6"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "SEM6+PLANNER6",
+      "actual": [
+        2,
+        "6"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B20",
+      "expected": [
+        2,
+        "6"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "SEM6+PLANNER6",
+      "actual": [
+        2,
+        "6"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B21",
+      "expected": [
+        2,
+        "6"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "SEM6+PLANNER6",
+      "actual": [
+        2,
+        "6"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B22",
+      "expected": [
+        2,
+        "6"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "SEM6+PLANNER6",
+      "actual": [
+        2,
+        "6"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B23",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "SEM6+PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B24",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "SEM6+PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B25",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B26",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B27",
+      "expected": [
+        4,
+        "7"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "7"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B28",
+      "expected": [
+        4,
+        "7"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        4,
+        "7"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B29",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B30",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B31",
+      "expected": [
+        5,
+        "8"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "8"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B32",
+      "expected": [
+        5,
+        "8"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "8"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B33",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B34",
+      "expected": null,
+      "pass": true,
+      "status": "infeasible",
+      "component": "PLANNER6",
+      "actual": null,
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B35",
+      "expected": [
+        5,
+        "12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "12"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B36",
+      "expected": [
+        5,
+        "12"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        5,
+        "12"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B37",
+      "expected": [
+        3,
+        "2"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "2"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B38",
+      "expected": [
+        3,
+        "2"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "2"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B39",
+      "expected": [
+        3,
+        "2"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "2"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B40",
+      "expected": [
+        3,
+        "2"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "2"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B41",
+      "expected": [
+        3,
+        "4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "4"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B42",
+      "expected": [
+        3,
+        "4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "4"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B43",
+      "expected": [
+        3,
+        "3"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "3"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B44",
+      "expected": [
+        3,
+        "3"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "3"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B45",
+      "expected": [
+        3,
+        "11"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "11"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B46",
+      "expected": [
+        3,
+        "11"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "11"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B47",
+      "expected": [
+        3,
+        "4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "4"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B48",
+      "expected": [
+        3,
+        "4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "4"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B49",
+      "expected": [
+        3,
+        "9"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "9"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B50",
+      "expected": [
+        3,
+        "9"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "9"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B51",
+      "expected": [
+        3,
+        "3"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "3"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B52",
+      "expected": [
+        3,
+        "3"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "3"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B53",
+      "expected": [
+        3,
+        "8"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "8"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B54",
+      "expected": [
+        3,
+        "8"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "8"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B55",
+      "expected": [
+        3,
+        "10"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "10"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B56",
+      "expected": [
+        3,
+        "10"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "10"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B57",
+      "expected": [
+        2,
+        "4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "4"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B58",
+      "expected": [
+        2,
+        "4"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        2,
+        "4"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B59",
+      "expected": [
+        3,
+        "7"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "7"
+      ],
+      "verified": true,
+      "panel": "beta"
+    },
+    {
+      "id": "B60",
+      "expected": [
+        3,
+        "7"
+      ],
+      "pass": true,
+      "status": "optimal",
+      "component": "PLANNER6",
+      "actual": [
+        3,
+        "7"
+      ],
+      "verified": true,
+      "panel": "beta"
+    }
+  ],
+  "finished_utc": "2027-01-01T17:30:18.862262+00:00",
+  "total": 108,
+  "passed": 108,
+  "counts": {
+    "infeasible": 28,
+    "optimal": 80
+  }
+}
