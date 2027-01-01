@@ -1,0 +1,3 @@
+# Exact release bytes are part of the reproducibility contract.
+* -text
+*.py diff=python

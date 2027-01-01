@@ -1,4 +1,4 @@
-"""Regenerate both frozen panels in temporary directories, outside the solver."""
+"""Regenerate the frozen panels in temporary directories, outside the solver."""
 from pathlib import Path
 import sys
 import subprocess
@@ -13,7 +13,9 @@ HERE = Path(__file__).resolve().parent
 def main():
     lock = json.loads((HERE / "panel-lock.json").read_bytes())
     with tempfile.TemporaryDirectory() as temp:
-        for panel in ["alpha", "beta"]:
+        for panel in ["alpha", "beta", "gamma"]:
+            if panel == "gamma":
+                lock = json.loads((HERE / "matrix-lock.json").read_bytes())
             path = Path(temp) / panel
             path.mkdir()
             generator = path / "generate.py"

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+reply.json
+periodic.json
+negative.json
+replay-output.json
+matrix-output.json

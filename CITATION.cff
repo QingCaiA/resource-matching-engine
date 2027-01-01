@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite this software release when using its code. Cite the book separately for mathematical background."
+title: "Resource Matching Engine / 资源分配与匹配通用引擎"
+type: software
+version: "0.1.0"
+date-released: 2027-01-02
+authors:
+  - name: "QingCaiA"
+license: MIT
+doi: "10.5281/zenodo.25873139"
+repository-code: "https://github.com/QingCaiA/resource-matching-engine"
+url: "https://doi.org/10.5281/zenodo.25873139"
+keywords:
+  - resource allocation
+  - matching
+  - combinatorial optimization
+  - certificate verification
+references:
+  - type: book
+    title: "Resource Allocation and Matching, Volumes I–IV / 资源分配与匹配(第一至第四卷)"
+    authors:
+      - name: "QingCaiA"
+    year: 2027
+    version: "0.4.2"
+    doi: "10.5281/zenodo.25872577"
+    publisher:
+      name: Zenodo
