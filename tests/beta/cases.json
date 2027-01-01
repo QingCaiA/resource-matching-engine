@@ -1,0 +1,8432 @@
+[
+  {
+    "id": "B01",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 7,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a3"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 3,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      2,
+      "0"
+    ]
+  },
+  {
+    "id": "B02",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 3,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [],
+          "cost": 7,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a3"
+        }
+      ]
+    },
+    "expected": [
+      2,
+      "0"
+    ]
+  },
+  {
+    "id": "B03",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 7,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a3"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 3,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": null
+  },
+  {
+    "id": "B04",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 3,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [],
+          "cost": 7,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a3"
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "id": "B05",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 7,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a3"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "B": 7
+    },
+    "expected": [
+      4,
+      "7"
+    ]
+  },
+  {
+    "id": "B06",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "B": 7,
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [],
+          "cost": 7,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a3"
+        }
+      ]
+    },
+    "expected": [
+      4,
+      "7"
+    ]
+  },
+  {
+    "id": "B07",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 7,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a3"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "B": 6
+    },
+    "expected": null
+  },
+  {
+    "id": "B08",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "B": 6,
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [],
+          "cost": 7,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a3"
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "id": "B09",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 0,
+              "weight": 3,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [
+                "left"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 3,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 8,
+              "weight": 1,
+              "tasks": [],
+              "use": [
+                "right"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "8"
+    ]
+  },
+  {
+    "id": "B10",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 0,
+          "weight": 3,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "left"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 3,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 8,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "right"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "8"
+    ]
+  },
+  {
+    "id": "B11",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 0,
+              "weight": 3,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [
+                "left"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 3,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 8,
+              "weight": 1,
+              "tasks": [],
+              "use": [
+                "right"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      4,
+      "12"
+    ]
+  },
+  {
+    "id": "B12",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 0,
+          "weight": 3,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "left"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 3,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 8,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "right"
+        }
+      ]
+    },
+    "expected": [
+      4,
+      "12"
+    ]
+  },
+  {
+    "id": "B13",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 0,
+              "weight": 3,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [
+                "left"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 3,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 8,
+              "weight": 1,
+              "tasks": [],
+              "use": [
+                "left"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "8"
+    ]
+  },
+  {
+    "id": "B14",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 0,
+          "weight": 3,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "left"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 3,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 8,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "left"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "8"
+    ]
+  },
+  {
+    "id": "B15",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 0,
+              "weight": 3,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [
+                "left"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 3,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 8,
+              "weight": 1,
+              "tasks": [],
+              "use": [
+                "left"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": null
+  },
+  {
+    "id": "B16",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 0,
+          "weight": 3,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "left"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 3,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 8,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "left"
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "id": "B17",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 1,
+              "tasks": [
+                "a",
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [
+                "b",
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x"
+      ],
+      "H": 2,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p"
+        ],
+        "c": [
+          "q"
+        ]
+      },
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": null
+  },
+  {
+    "id": "B18",
+    "input": {
+      "bans": [
+        "x"
+      ],
+      "H": 2,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p"
+        ],
+        "c": [
+          "q"
+        ]
+      },
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 1,
+          "tasks": [
+            "a",
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [
+            "b",
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "id": "B19",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 1,
+              "tasks": [
+                "a",
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [
+                "b",
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x"
+      ],
+      "H": 2,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ]
+      },
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      2,
+      "6"
+    ]
+  },
+  {
+    "id": "B20",
+    "input": {
+      "bans": [
+        "x"
+      ],
+      "H": 2,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ]
+      },
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 1,
+          "tasks": [
+            "a",
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [
+            "b",
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        }
+      ]
+    },
+    "expected": [
+      2,
+      "6"
+    ]
+  },
+  {
+    "id": "B21",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 1,
+              "tasks": [
+                "a",
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [
+                "b",
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x"
+      ],
+      "H": 2,
+      "pools": {
+        "p": 2,
+        "q": 1
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p"
+        ],
+        "c": [
+          "q"
+        ]
+      },
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      2,
+      "6"
+    ]
+  },
+  {
+    "id": "B22",
+    "input": {
+      "bans": [
+        "x"
+      ],
+      "H": 2,
+      "pools": {
+        "p": 2,
+        "q": 1
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p"
+        ],
+        "c": [
+          "q"
+        ]
+      },
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 1,
+          "tasks": [
+            "a",
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [
+            "b",
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        }
+      ]
+    },
+    "expected": [
+      2,
+      "6"
+    ]
+  },
+  {
+    "id": "B23",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 1,
+              "tasks": [
+                "a",
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [
+                "b",
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x"
+      ],
+      "H": 2,
+      "pools": {
+        "p": 1,
+        "q": 1
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ]
+      },
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": null
+  },
+  {
+    "id": "B24",
+    "input": {
+      "bans": [
+        "x"
+      ],
+      "H": 2,
+      "pools": {
+        "p": 1,
+        "q": 1
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ]
+      },
+      "limits": [],
+      "rule": {
+        "initial": [
+          0,
+          1
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 1,
+          "tasks": [
+            "a",
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [
+            "b",
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "id": "B25",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "z"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": null
+  },
+  {
+    "id": "B26",
+    "input": {
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ],
+        [
+          "s2",
+          "t2"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [
+            "z"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a0"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a1"
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "id": "B27",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "z"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      4,
+      "7"
+    ]
+  },
+  {
+    "id": "B28",
+    "input": {
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ],
+        [
+          "s2",
+          "t2"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [
+            "z"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a0"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a1"
+        }
+      ]
+    },
+    "expected": [
+      4,
+      "7"
+    ]
+  },
+  {
+    "id": "B29",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "z"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 5,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": null
+  },
+  {
+    "id": "B30",
+    "input": {
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 5,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ],
+        [
+          "s2",
+          "t2"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [
+            "z"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a0"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a1"
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "id": "B31",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "z"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 5,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          4
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      5,
+      "8"
+    ]
+  },
+  {
+    "id": "B32",
+    "input": {
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 5,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          4
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ],
+        [
+          "s2",
+          "t2"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [
+            "z"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a0"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a1"
+        }
+      ]
+    },
+    "expected": [
+      5,
+      "8"
+    ]
+  },
+  {
+    "id": "B33",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "z"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          4
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": null
+  },
+  {
+    "id": "B34",
+    "input": {
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          4
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ],
+        [
+          "s2",
+          "t2"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [
+            "z"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a0"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a1"
+        }
+      ]
+    },
+    "expected": null
+  },
+  {
+    "id": "B35",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "z"
+              ],
+              "cost": 1,
+              "weight": 5,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [],
+              "use": [],
+              "ids": [
+                "b2a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 5,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          4
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      5,
+      "12"
+    ]
+  },
+  {
+    "id": "B36",
+    "input": {
+      "bans": [
+        "x",
+        "y",
+        "z"
+      ],
+      "H": 5,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {},
+      "limits": [
+        [
+          [
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          4
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "z",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ],
+        [
+          "s2",
+          "t2"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [
+            "z"
+          ],
+          "cost": 1,
+          "weight": 5,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a0"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [],
+          "src": "s2",
+          "dst": "t2",
+          "id": "b2a1"
+        }
+      ]
+    },
+    "expected": [
+      5,
+      "12"
+    ]
+  },
+  {
+    "id": "B37",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 0,
+              "weight": 3,
+              "tasks": [
+                "a"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 2,
+              "weight": 4,
+              "tasks": [
+                "b"
+              ],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 3,
+              "weight": 3,
+              "tasks": [
+                "b"
+              ],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 6,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "2"
+    ]
+  },
+  {
+    "id": "B38",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 0,
+          "weight": 3,
+          "tasks": [
+            "a"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "blue"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 2,
+          "weight": 4,
+          "tasks": [
+            "b"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 3,
+          "weight": 3,
+          "tasks": [
+            "b"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 6,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "2"
+    ]
+  },
+  {
+    "id": "B39",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 2,
+              "weight": 2,
+              "tasks": [
+                "d"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 2,
+              "tasks": [
+                "a"
+              ],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "2"
+    ]
+  },
+  {
+    "id": "B40",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [
+            "b"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "blue"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 2,
+          "weight": 2,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 2,
+          "tasks": [
+            "a"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "2"
+    ]
+  },
+  {
+    "id": "B41",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 4,
+              "weight": 4,
+              "tasks": [
+                "c"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 4,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 6,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 2,
+              "weight": 3,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 5,
+              "weight": 3,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 1,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "4"
+    ]
+  },
+  {
+    "id": "B42",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 4,
+          "weight": 4,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 4,
+          "tasks": [
+            "d"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [],
+          "cost": 6,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 2,
+          "weight": 3,
+          "tasks": [
+            "b"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0",
+          "channel": "red"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 5,
+          "weight": 3,
+          "tasks": [
+            "c"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [],
+          "cost": 1,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "4"
+    ]
+  },
+  {
+    "id": "B43",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 0,
+              "weight": 4,
+              "tasks": [
+                "c"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 5,
+              "weight": 2,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 4,
+              "tasks": [
+                "a"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 3,
+              "weight": 3,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 1,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "3"
+    ]
+  },
+  {
+    "id": "B44",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 0,
+          "weight": 4,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "blue"
+        },
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 5,
+          "weight": 2,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 4,
+          "tasks": [
+            "a"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0",
+          "channel": "blue"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 3,
+          "weight": 3,
+          "tasks": [
+            "b"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 1,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "3"
+    ]
+  },
+  {
+    "id": "B45",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 4,
+              "weight": 3,
+              "tasks": [
+                "a"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 2,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 7,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 2,
+              "weight": 4,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 4,
+              "weight": 3,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 7,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "11"
+    ]
+  },
+  {
+    "id": "B46",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 4,
+          "weight": 3,
+          "tasks": [
+            "a"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 2,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 7,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 2,
+          "weight": 4,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0",
+          "channel": "red"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 4,
+          "weight": 3,
+          "tasks": [
+            "b"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 7,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "11"
+    ]
+  },
+  {
+    "id": "B47",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 4,
+              "tasks": [
+                "c"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 3,
+              "weight": 4,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "4"
+    ]
+  },
+  {
+    "id": "B48",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 4,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "red"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 3,
+          "weight": 4,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0",
+          "channel": "red"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "4"
+    ]
+  },
+  {
+    "id": "B49",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 4,
+              "weight": 3,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 5,
+              "weight": 3,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 6,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 5,
+              "weight": 3,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "9"
+    ]
+  },
+  {
+    "id": "B50",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 4,
+          "weight": 3,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "red"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 5,
+          "weight": 3,
+          "tasks": [
+            "d"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [],
+          "cost": 6,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0",
+          "channel": "red"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 5,
+          "weight": 3,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "9"
+    ]
+  },
+  {
+    "id": "B51",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 3,
+              "weight": 2,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 2,
+              "weight": 2,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 1,
+              "weight": 2,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 2,
+              "weight": 4,
+              "tasks": [
+                "d"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "3"
+    ]
+  },
+  {
+    "id": "B52",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 3,
+          "weight": 2,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 2,
+          "weight": 2,
+          "tasks": [
+            "b"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [],
+          "cost": 1,
+          "weight": 2,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0",
+          "channel": "red"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 2,
+          "weight": 4,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "3"
+    ]
+  },
+  {
+    "id": "B53",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 1,
+              "weight": 4,
+              "tasks": [
+                "d"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 1,
+              "weight": 2,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 7,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "8"
+    ]
+  },
+  {
+    "id": "B54",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [],
+          "cost": 1,
+          "weight": 4,
+          "tasks": [
+            "d"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "red"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 1,
+          "weight": 2,
+          "tasks": [
+            "b"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 7,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "8"
+    ]
+  },
+  {
+    "id": "B55",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 4,
+              "weight": 3,
+              "tasks": [
+                "c"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 3,
+              "tasks": [
+                "c"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 6,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [
+                "y"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [
+                "c",
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 7,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "10"
+    ]
+  },
+  {
+    "id": "B56",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o2",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 4,
+          "weight": 3,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 3,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 6,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0"
+        },
+        {
+          "fail": [
+            "y"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [
+            "c",
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [],
+          "cost": 7,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "10"
+    ]
+  },
+  {
+    "id": "B57",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 4,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 4,
+              "weight": 1,
+              "tasks": [
+                "a"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 0,
+              "weight": 1,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "blue"
+              ],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 3,
+              "weight": 1,
+              "tasks": [
+                "a"
+              ],
+              "use": [],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 2,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      2,
+      "4"
+    ]
+  },
+  {
+    "id": "B58",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 1,
+        "q": 2
+      },
+      "eligible": {
+        "a": [
+          "p"
+        ],
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          2
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 4,
+          "tasks": [
+            "b"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 4,
+          "weight": 1,
+          "tasks": [
+            "a"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 0,
+          "weight": 1,
+          "tasks": [
+            "b"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0",
+          "channel": "blue"
+        },
+        {
+          "fail": [],
+          "cost": 3,
+          "weight": 1,
+          "tasks": [
+            "a"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1"
+        },
+        {
+          "fail": [],
+          "cost": 2,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      2,
+      "4"
+    ]
+  },
+  {
+    "id": "B59",
+    "input": {
+      "domain": "options",
+      "blocks": [
+        {
+          "options": [
+            {
+              "fail": [
+                "x"
+              ],
+              "cost": 2,
+              "weight": 2,
+              "tasks": [
+                "d"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b0a0"
+              ]
+            },
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 2,
+              "weight": 4,
+              "tasks": [
+                "b"
+              ],
+              "use": [],
+              "ids": [
+                "b0a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 6,
+              "weight": 1,
+              "tasks": [
+                "c"
+              ],
+              "use": [],
+              "ids": [
+                "b0a2"
+              ]
+            }
+          ]
+        },
+        {
+          "options": [
+            {
+              "fail": [
+                "x",
+                "y"
+              ],
+              "cost": 4,
+              "weight": 4,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a0"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 5,
+              "weight": 4,
+              "tasks": [
+                "b"
+              ],
+              "use": [
+                "red"
+              ],
+              "ids": [
+                "b1a1"
+              ]
+            },
+            {
+              "fail": [],
+              "cost": 1,
+              "weight": 1,
+              "tasks": [
+                "d"
+              ],
+              "use": [],
+              "ids": [
+                "b1a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      3,
+      "7"
+    ]
+  },
+  {
+    "id": "B60",
+    "input": {
+      "bans": [
+        "x",
+        "y"
+      ],
+      "H": 4,
+      "pools": {
+        "p": 2,
+        "q": 2
+      },
+      "eligible": {
+        "b": [
+          "p",
+          "q"
+        ],
+        "c": [
+          "q"
+        ],
+        "d": [
+          "p",
+          "q"
+        ]
+      },
+      "limits": [
+        [
+          [
+            1
+          ],
+          3
+        ]
+      ],
+      "rule": {
+        "initial": [
+          0,
+          1,
+          2
+        ],
+        "layers": [
+          [
+            {
+              "obs": "o0",
+              "ban": null,
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o0",
+              "ban": "x",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "obs": "o1",
+              "ban": "y",
+              "edges": [
+                {
+                  "to": 0
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      "demands": [
+        [
+          "s0",
+          "t0"
+        ],
+        [
+          "s1",
+          "t1"
+        ]
+      ],
+      "arcs": [
+        {
+          "fail": [
+            "x"
+          ],
+          "cost": 2,
+          "weight": 2,
+          "tasks": [
+            "d"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a0",
+          "channel": "red"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 2,
+          "weight": 4,
+          "tasks": [
+            "b"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a1"
+        },
+        {
+          "fail": [],
+          "cost": 6,
+          "weight": 1,
+          "tasks": [
+            "c"
+          ],
+          "src": "s0",
+          "dst": "t0",
+          "id": "b0a2"
+        },
+        {
+          "fail": [
+            "x",
+            "y"
+          ],
+          "cost": 4,
+          "weight": 4,
+          "tasks": [
+            "b"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a0",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 5,
+          "weight": 4,
+          "tasks": [
+            "b"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a1",
+          "channel": "red"
+        },
+        {
+          "fail": [],
+          "cost": 1,
+          "weight": 1,
+          "tasks": [
+            "d"
+          ],
+          "src": "s1",
+          "dst": "t1",
+          "id": "b1a2"
+        }
+      ]
+    },
+    "expected": [
+      3,
+      "7"
+    ]
+  }
+]
